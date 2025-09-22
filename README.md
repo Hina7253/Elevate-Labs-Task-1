@@ -23,7 +23,7 @@ It allows users to perform multiple arithmetic operations continuously until the
 ## 📂 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/repository-name.git
+   git clone https://github.com/Hina7253/Elevate-Labs-Task-1.git
 
   ## 🎯 Internship Context
 
